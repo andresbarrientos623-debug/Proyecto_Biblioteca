@@ -1,0 +1,16 @@
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.csproj.AssemblyReference.cache
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.FormLibros.resources
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.FormLogin.resources
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.MenuPrincipal.resources
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.Properties.Resources.resources
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.csproj.GenerateResource.cache
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\bin\Debug\Proyecto_Biblioteca.exe.config
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\bin\Debug\Proyecto_Biblioteca.exe
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\bin\Debug\Proyecto_Biblioteca.pdb
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.exe
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.pdb
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.exe.config
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.FormPrestamos.resources
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.FormSuscriptores.resources
+C:\Users\ADMIN\source\repos\Proyecto_Biblioteca\Proyecto_Biblioteca\obj\Debug\Proyecto_Biblioteca.FormPrestamosVigentes.resources
